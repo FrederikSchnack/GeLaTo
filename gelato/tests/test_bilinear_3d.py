@@ -24,7 +24,7 @@ DIM = 3
 
 #==============================================================================
 def test_bilinear_3d_mapping_1():
-    domain = Domain('Omega', dim=DIM)
+    domain = Domain('Omega', ldim=DIM)
 
     M = Mapping('M', DIM)
 
@@ -46,7 +46,7 @@ def test_bilinear_3d_mapping_1():
 # TODO it takes some time => optimize LogicalExpr
 #      using nodes to describe subexpresions
 def test_bilinear_3d_mapping_2():
-    domain = Domain('Omega', dim=DIM)
+    domain = Domain('Omega', ldim=DIM)
 
     M = Mapping('M', DIM)
 

@@ -41,8 +41,8 @@ install_requires = [
     'matplotlib',
 
     # Our libraries from PyPi
-    # TODO: replace the commit of SymPDE master by the next release
-    'sympde @ git+https://github.com/pyccel/sympde.git@b22ced9c0ebb78db31fea4fe70e27cc52e144000',
+    # TODO: replace the commit of SymPDE (pyccel/sympde PR #188) by the next release
+    'sympde @ git+https://github.com/pyccel/sympde.git@b7d9c887659d9acbeb225a833de13747fa39f2a1',
 ]
 
 # ...

@@ -24,7 +24,7 @@ DIM = 2
 
 #==============================================================================
 def test_bilinear_2d_1():
-    domain = Domain('Omega', dim=DIM)
+    domain = Domain('Omega', ldim=DIM)
 
     V = VectorFunctionSpace('V', domain)
 
@@ -40,7 +40,7 @@ def test_bilinear_2d_1():
 
 #==============================================================================
 def test_bilinear_2d_2():
-    domain = Domain('Omega', dim=DIM)
+    domain = Domain('Omega', ldim=DIM)
 
     V = ScalarFunctionSpace('V', domain)
 
@@ -54,7 +54,7 @@ def test_bilinear_2d_2():
 
 #==============================================================================
 def test_bilinear_2d_3():
-    domain = Domain('Omega', dim=DIM)
+    domain = Domain('Omega', ldim=DIM)
 
     V = ScalarFunctionSpace('V', domain)
 
@@ -70,7 +70,7 @@ def test_bilinear_2d_3():
 
 #==============================================================================
 def test_bilinear_2d_mapping_1():
-    domain = Domain('Omega', dim=DIM)
+    domain = Domain('Omega', ldim=DIM)
 
     M = Mapping('M', DIM)
 
@@ -90,7 +90,7 @@ def test_bilinear_2d_mapping_1():
 
 #==============================================================================
 def test_bilinear_2d_mapping_2():
-    domain = Domain('Omega', dim=DIM)
+    domain = Domain('Omega', ldim=DIM)
 
     M = Mapping('M', DIM)
 

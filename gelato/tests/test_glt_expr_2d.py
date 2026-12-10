@@ -24,7 +24,7 @@ DIM = 2
 
 #==============================================================================
 def test_glt_expr_2d_1():
-    domain = Domain('Omega', dim=DIM)
+    domain = Domain('Omega', ldim=DIM)
 
     V = ScalarFunctionSpace('V', domain)
 

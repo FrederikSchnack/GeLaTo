@@ -28,7 +28,7 @@ DIM = 2
 
 #==============================================================================
 def test_gelatize_2d_1():
-    domain = Domain('Omega', dim=DIM)
+    domain = Domain('Omega', ldim=DIM)
 
     V = ScalarFunctionSpace('V', domain)
 
@@ -47,7 +47,7 @@ def test_gelatize_2d_1():
 
 #==============================================================================
 def test_gelatize_2d_2():
-    domain = Domain('Omega', dim=DIM)
+    domain = Domain('Omega', ldim=DIM)
 
     V = ScalarFunctionSpace('V', domain)
 
@@ -65,7 +65,7 @@ def test_gelatize_2d_2():
 
 #==============================================================================
 def test_gelatize_2d_3():
-    domain = Domain('Omega', dim=DIM)
+    domain = Domain('Omega', ldim=DIM)
 
     V = ScalarFunctionSpace('V', domain)
 
@@ -83,7 +83,7 @@ def test_gelatize_2d_3():
 
 #==============================================================================
 def test_gelatize_2d_4():
-    domain = Domain('Omega', dim=DIM)
+    domain = Domain('Omega', ldim=DIM)
 
     V = ScalarFunctionSpace('V', domain)
 
@@ -101,7 +101,7 @@ def test_gelatize_2d_4():
 
 #==============================================================================
 def test_gelatize_2d_5():
-    domain = Domain('Omega', dim=DIM)
+    domain = Domain('Omega', ldim=DIM)
 
     V = ScalarFunctionSpace('V', domain)
 
@@ -119,7 +119,7 @@ def test_gelatize_2d_5():
 
 #==============================================================================
 def test_gelatize_2d_6():
-    domain = Domain('Omega', dim=DIM)
+    domain = Domain('Omega', ldim=DIM)
 
     V = ScalarFunctionSpace('V', domain)
 
@@ -140,7 +140,7 @@ def test_gelatize_2d_6():
 
 #==============================================================================
 def test_gelatize_2d_7():
-    domain = Domain('Omega', dim=DIM)
+    domain = Domain('Omega', ldim=DIM)
 
     V = ScalarFunctionSpace('V', domain)
 
@@ -163,7 +163,7 @@ def test_gelatize_2d_7():
 #==============================================================================
 ## TODO
 #def test_gelatize_2d_8():
-#    domain = Domain('Omega', dim=DIM)
+#    domain = Domain('Omega', ldim=DIM)
 #
 #    V = ScalarFunctionSpace('V', domain)
 #
