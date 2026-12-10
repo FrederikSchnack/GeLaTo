@@ -42,7 +42,7 @@ install_requires = [
 
     # Our libraries from PyPi
     # TODO: replace the commit of SymPDE (pyccel/sympde PR #188) by the next release
-    'sympde @ git+https://github.com/pyccel/sympde.git@b7d9c887659d9acbeb225a833de13747fa39f2a1',
+    'sympde @ git+https://github.com/pyccel/sympde.git@bc53502df0417d19b1fc1f7750b482309fba2b2e',
 ]
 
 # ...
